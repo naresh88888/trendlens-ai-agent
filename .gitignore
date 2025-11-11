@@ -1,0 +1,28 @@
+# Python & virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Environment and system files
+.env
+.DS_Store
+Thumbs.db
+
+# Logs and caches
+*.log
+*.sqlite3
+*.db
+.cache/
+.tmp/
+
+# ADK build or temp files
+.adk/
+.history/
+.idea/
+.vscode/
+
+# Node or web stuff (if ever added)
+node_modules/
+dist/
+build/
